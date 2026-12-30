@@ -1,0 +1,1 @@
+{"name":"wein.dockyard","version":"0.1.0","title":"Dockyard","description":"Private Ubuntu workspaces on Apple Container with filtered Internet egress.","icon":"computer","requires":["pi.coding","pi.environments","pi.sessions","pi.tools"]}
