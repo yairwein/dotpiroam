@@ -1,0 +1,7 @@
+{
+	"name": "wein.machine-marks",
+	"version": "0.1.0",
+	"title": "Session machines",
+	"description": "Small machine icons for Coding session links and Chat tabs, with locked host icons for Dockyard.",
+	"requires": ["pi.coding", "pi.sessions", "pi.environments"]
+}

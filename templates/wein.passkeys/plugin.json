@@ -1,0 +1,9 @@
+{
+  "name": "wein.passkeys",
+  "title": "Remote passkeys",
+  "version": "0.3.0",
+  "description": "Required WebAuthn owner sign-in for the main Pi over PageKite. Native loopback recovery remains available.",
+  "requires": [
+    "pi.sign-in"
+  ]
+}

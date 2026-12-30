@@ -1,0 +1,11 @@
+{
+	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+	"name": "wein.tether",
+	"title": "Tether machines",
+	"description": "Machines reached through a laptop-initiated SSH tether: the host's Pi Roam runs tools on the laptop over the tunnel's Unix socket.",
+	"icon": "terminal",
+	"requires": [
+		"pi.environments"
+	],
+	"version": "0.1.0"
+}

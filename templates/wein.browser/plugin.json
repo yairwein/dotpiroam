@@ -1,0 +1,7 @@
+{
+	"name": "wein.browser",
+	"version": "0.1.0",
+	"title": "Browser",
+	"description": "A shared browser tab with owner takeover and encrypted Chromium profiles.",
+	"requires": ["pi.transcript", "pi.coding", "pi.environments", "pi.harness"]
+}

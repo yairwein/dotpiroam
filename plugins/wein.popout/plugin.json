@@ -1,0 +1,7 @@
+{
+	"name": "wein.popout",
+	"version": "0.1.0",
+	"title": "Widget pop-out",
+	"description": "Open a widget in a separate browser window, or return it to its Pi session.",
+	"requires": ["pi.html-widgets", "pi.coding"]
+}

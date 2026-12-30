@@ -1,0 +1,7 @@
+{
+	"name": "wein.phone",
+	"version": "0.1.0",
+	"title": "Phone",
+	"description": "Live USB control of the dedicated iPhone, with a single owner-granted agent session.",
+	"requires": ["pi.transcript", "pi.coding", "pi.environments", "pi.harness"]
+}
